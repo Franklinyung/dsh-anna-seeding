@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Anna's Archive seeding",
+    "description": "Independent community seeding tool; see the details for background. After Anna's Archive announced its shutdown in December 2026, volunteer seeding aims to keep existing torrents alive. Adds the `/anna-archive-seeding` agent skill: it asks you to choose the disk and actual data cap, then walks through deploying and operating a seeding workspace across Windows, macOS, and Linux: client setup, Web UI security, capacity phases, endangered seeds, dead-seed strategy, monitoring, and handoff. The client proxy defaults to direct/no proxy and the agent reminds the user to check it. The full cross-platform guide and a handoff prompt are bundled with the skill. The plugin supplies instructions; it does not install software, choose content, or decide capacity for you."
+  }
+}

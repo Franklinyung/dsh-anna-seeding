@@ -1,0 +1,4 @@
+# Adds the Anna's Archive seeding skill to the current DSH profile.
+- insert:
+    - id: anna-archive-seeding
+      name: 'dsh-anna-seeding'

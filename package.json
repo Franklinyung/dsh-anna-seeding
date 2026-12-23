@@ -1,0 +1,38 @@
+{
+  "name": "dsh-anna-seeding",
+  "version": "1.0.4",
+  "description": "Adds an Anna's Archive seeding skill with a cross-platform deployment guide and handoff prompt.",
+  "license": "MIT",
+  "type": "module",
+  "icon": "icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Franklinyung/dsh-anna-seeding.git"
+  },
+  "homepage": "https://github.com/Franklinyung/dsh-anna-seeding#readme",
+  "bugs": {
+    "url": "https://github.com/Franklinyung/dsh-anna-seeding/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "SKILL.md",
+    "guide.md",
+    "one-click-prompt.md",
+    "README.md",
+    "LICENSE",
+    "icon.svg",
+    "locale/*.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
