@@ -63,6 +63,12 @@
    git clone https://github.com/Franklinyung/dsh-anna-seeding
    ```
 
+   如果 DSH Agent 有插件管理工具，也可以直接把 Git 安装目标设为：
+
+   ```text
+   github:Franklinyung/dsh-anna-seeding
+   ```
+
 2. 打开 DSH 的 **Plugins** → **Add plugin / 添加插件**，选择解压后或克隆得到的 `dsh-anna-seeding` 目录（不要选 zip 文件本身）。
 3. 确认插件已启用，新建一个会话。
 4. 输入 `/anna-archive-seeding`，或让 Agent 加载 `anna-archive-seeding` 技能。
